@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/sunnfrant"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieAnimationView"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="28dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/searchView"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/clear_day" />
+
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/seach_edit"
+        android:contextClickable="true"
+        android:iconifiedByDefault="false"
+        android:queryHint="Seach For City"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/cityName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:drawableLeft="@drawable/outline_add_location_24"
+        android:drawablePadding="15dp"
+        android:textColor="@color/Aqua"
+        android:textSize="25sp"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintEnd_toEndOf="@+id/searchView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchView" />
+
+    <TextView
+        android:id="@+id/today"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="140dp"
+        android:layout_marginEnd="72dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Today"
+        android:textColor="@color/Aqua"
+        android:textSize="35sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.478"
+        app:layout_constraintStart_toEndOf="@+id/lottieAnimationView"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--    <ImageView-->
+<!--        android:id="@+id/imageView2"-->
+<!--        android:layout_width="150dp"-->
+<!--        android:layout_height="150dp"-->
+<!--        android:layout_marginTop="44dp"-->
+<!--        android:src="@raw/clear_day"-->
+<!--        app:layout_constraintEnd_toStartOf="@+id/today"-->
+<!--        app:layout_constraintHorizontal_bias="0.0"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/searchView" />-->
+
+    <TextView
+        android:id="@+id/humidity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="00:00 °C"
+        android:textColor="@color/Aqua"
+        android:textSize="40dp"
+        app:layout_constraintEnd_toEndOf="@+id/today"
+        app:layout_constraintHorizontal_bias="0.563"
+        app:layout_constraintStart_toStartOf="@+id/today"
+        app:layout_constraintTop_toBottomOf="@+id/today" />
+
+    <TextView
+        android:id="@+id/sunny"
+        android:layout_width="80dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="4dp"
+        android:text="Sunny"
+        android:textColor="@color/Aqua"
+        android:textSize="25dp"
+        app:layout_constraintEnd_toStartOf="@+id/humidity"
+        app:layout_constraintStart_toStartOf="@+id/lottieAnimationView"
+        app:layout_constraintTop_toBottomOf="@+id/lottieAnimationView" />
+
+    <TextView
+        android:id="@+id/maxid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="24dp"
+        android:text="Max:00:00 °C"
+        android:textColor="@color/Aqua"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView"
+        app:layout_constraintHorizontal_bias="0.276"
+        app:layout_constraintStart_toEndOf="@+id/sunny"
+        app:layout_constraintTop_toBottomOf="@+id/humidity" />
+
+    <TextView
+        android:id="@+id/minid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Min:00:00 °C"
+        android:textColor="@color/Aqua"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/maxid"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/maxid"
+        app:layout_constraintTop_toBottomOf="@+id/maxid" />
+
+    <TextView
+        android:id="@+id/days"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Tuesday"
+        android:textColor="@color/Aqua"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/minid"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/minid" />
+
+    <TextView
+        android:id="@+id/datewthemanths"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="29 january 2025"
+        android:textColor="@color/Aqua"
+        app:layout_constraintEnd_toEndOf="@+id/days"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/days"
+        app:layout_constraintTop_toBottomOf="@+id/days" />
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="348dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/frame_layout_edit"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/datewthemanths">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:id="@+id/id1"
+                android:layout_width="85dp"
+                android:layout_height="88dp"
+                android:background="@drawable/frame_layout_edit"
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                tools:layout_editor_absoluteY="1dp">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="37dp"
+                    android:padding="2dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/frame_layout_edit"
+                    app:srcCompat="@drawable/img_5" />
+
+                <TextView
+                    android:id="@+id/humidity2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="00 %" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="3dp"
+                    android:text="Humidity" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/id2"
+                android:layout_width="85dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/frame_layout_edit"
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+<!--                <ImageView-->
+<!--                    android:layout_width="30dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:background="@drawable/frame_layout_edit"-->
+<!--                    app:srcCompat="@raw/speedometer" />-->
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/windAnimation"
+                    android:layout_width="30dp"
+                    android:layout_height="37dp"
+                    app:lottie_rawRes="@raw/speedometer"
+                    android:layout_marginTop="4dp"
+                    app:lottie_autoPlay="true"
+                    android:background="@drawable/frame_layout_edit"
+                    app:lottie_loop="true" />
+
+
+                <TextView
+                    android:id="@+id/windSpeed2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="0.00 M/s" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="3dp"
+                    android:text="WindSpeed" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/id3"
+                android:layout_width="85dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/frame_layout_edit"
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="37dp"
+                    android:padding="4dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/frame_layout_edit"
+                    app:srcCompat="@drawable/img_6" />
+
+                <TextView
+                    android:id="@+id/condition2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="SUNNY" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="Condition" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/id4"
+                android:layout_width="85dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/frame_layout_edit"
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="37dp"
+                    android:padding="4dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/frame_layout_edit"
+                    app:srcCompat="@drawable/img_7" />
+
+                <TextView
+                    android:id="@+id/sunRise"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="00:00" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="Sunrise" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/id5"
+                android:layout_width="85dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/frame_layout_edit"
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="37dp"
+                    android:padding="4dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/frame_layout_edit"
+                    app:srcCompat="@drawable/img_8" />
+
+                <TextView
+                    android:id="@+id/sunSet"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="00:00" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="Sunset" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/id6"
+                android:layout_width="85dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/frame_layout_edit"
+                android:gravity="bottom|center"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="37dp"
+                    android:layout_marginTop="4dp"
+                    android:padding="4dp"
+                    android:background="@drawable/frame_layout_edit"
+                    app:srcCompat="@drawable/ocean" />
+
+                <TextView
+                    android:id="@+id/sealevel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="0000 pha" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="2dp"
+                    android:text="Sea" />
+            </LinearLayout>
+
+            <!-- Flow Helper -->
+            <androidx.constraintlayout.helper.widget.Flow
+                android:id="@+id/flow"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="14dp"
+                android:orientation="horizontal"
+                app:constraint_referenced_ids="id1,id2,id3,id4,id5,id6"
+                app:flow_horizontalGap="10dp"
+                app:flow_maxElementsWrap="3"
+                app:flow_verticalGap="10dp"
+                app:flow_wrapMode="chain"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
